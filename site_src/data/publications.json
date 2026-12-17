@@ -5,6 +5,16 @@
       "title": "Publications",
       "items": [
         {
+          "title": "One-Step Generative Modeling via Wasserstein Gradient Flows.",
+          "authors": ["Jiaqi Han*", "Puheng Li*", "Qiushan Guo", "Renyuan Xu", "Stefano Ermon", "Emmanuel J. Candès"],
+          "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027)",
+          "year": 2027,
+          "links": [
+            {"label": "arXiv", "url": "https://arxiv.org/abs/2605.11755"},
+            {"label": "Project Page", "url": "https://hanjq17.github.io/W-Flow/"}
+          ]
+        },
+        {
           "title": "Adaptive Spectral Feature Forecasting for Diffusion Sampling Acceleration.",
           "authors": ["Jiaqi Han", "Juntong Shi", "Puheng Li", "Haotian Ye", "Qiushan Guo", "Stefano Ermon"],
           "venue": "The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026 (CVPR 2026)",
@@ -81,15 +91,6 @@
           "year": 2026,
           "links": [
             {"label": "arXiv", "url": "https://arxiv.org/abs/2606.12935"}
-          ]
-        },
-        {
-          "title": "One-Step Generative Modeling via Wasserstein Gradient Flows.",
-          "authors": ["Jiaqi Han*", "Puheng Li*", "Qiushan Guo", "Renyuan Xu", "Stefano Ermon", "Emmanuel J. Candès"],
-          "year": 2026,
-          "links": [
-            {"label": "arXiv", "url": "https://arxiv.org/abs/2605.11755"},
-            {"label": "Project Page", "url": "https://hanjq17.github.io/W-Flow/"}
           ]
         },
         {
